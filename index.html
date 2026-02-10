@@ -9,31 +9,45 @@
   <body>
     <main>
       <form>
-        <div class="username_input">
-          <label for="username">Username</label>
-          <input type="text" id="username" required placeholder="Enter username" />
-        </div>
-        <div class="password_input">
-          <label for="pass">Password</label>
-          <input type="password" id="pass" required placeholder="Enter password" />
-        <span class="notify">Your password is between 4 and 12 characters</span>
-        </div>
-        <div class="text_input">
+        <div class="container">
+          <div class="username_input">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              id="username"
+              required
+              placeholder="Enter username"
+            />
+          </div>
+          <div class="password_input">
+            <label for="pass">Password</label>
+            <input
+              type="password"
+              id="pass"
+              required
+              placeholder="Enter password"
+            />
+            <span class="notify"
+              >Your password is between 4 and 12 characters</span
+            >
+          </div>
+          <div class="text_input">
             <label for="text">Input Text Label</label>
-            <input type="text" id="text" required >
-            <span class="error_msg">Error message informing me of a problem</span>
+            <input type="text" id="text" required />
+            <span class="error_msg"
+              >Error message informing me of a problem</span
+            >
+          </div>
         </div>
-        
-        <input type="checkbox" id="remember">
-        <label for="remember">Remember me</label>
-
+        <div class="remember_box">
+          <input type="checkbox" id="remember" />
+          <label for="remember" class="remember">Remember me</label>
+        </div>
         <div class="on_off">
-            <input type="checkbox" id="turn">
-            <label for="turn">Off</label>
+          <input type="checkbox" id="turn" />
+          <label for="turn" class="turn">Off</label>
         </div>
       </form>
-
-
     </main>
   </body>
 </html>
