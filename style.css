@@ -91,4 +91,72 @@ main input#remember:checked {
 main .remember_box {
   display: flex;
   align-items: center;
+}
+
+.on_off {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+}
+.on_off #turn {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  width: 49px;
+  height: 24px;
+  border-radius: 32px;
+  border: 1px solid #cccccc;
+  position: relative;
+  transition: all 600ms;
+  cursor: pointer;
+}
+.on_off #turn:checked {
+  background-color: #7a5cfa;
+}
+.on_off #turn::before, .on_off #turn::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  top: 1px;
+  background-color: #f4f4f4;
+  transition: all 200ms;
+}
+.on_off #turn::after {
+  right: 1px;
+}
+.on_off #turn::before {
+  left: 1px;
+  opacity: 0;
+}
+.on_off #turn:checked::before {
+  opacity: 1;
+}
+.on_off #turn:checked::after {
+  opacity: 0;
+}
+
+.radio {
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  margin-top: 32px;
+}
+.radio label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  margin-left: 16px;
+}
+.radio input {
+  width: 24px;
+  height: 24px;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  cursor: pointer;
 }/*# sourceMappingURL=style.css.map */

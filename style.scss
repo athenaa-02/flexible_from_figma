@@ -107,10 +107,77 @@ main {
     &:checked {
       background-color: $purple_color;
     }
- 
   }
   .remember_box {
     display: flex;
     align-items: center;
+  }
+}
+
+.on_off {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+
+  #turn {
+    appearance: none;
+    width: 49px;
+    height: 24px;
+    border-radius: 32px;
+    border: 1px solid $grey_color;
+    position: relative;
+    transition: all 600ms;
+    cursor: pointer;
+
+    &:checked {
+      background-color: $purple_color;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border: 1px solid $grey_color;
+      border-radius: 50%;
+      top: 1px;
+      background-color: $light_grey;
+      transition: all 200ms;
+    }
+    &::after {
+      right: 1px;
+    }
+    &::before {
+      left: 1px;
+      opacity: 0;
+    }
+
+    &:checked::before {
+      opacity: 1;
+    }
+    &:checked::after {
+      opacity: 0;
+    }
+  }
+}
+
+.radio {
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  margin-top: 32px;
+
+  label {
+    @include big_label;
+  }
+
+  input {
+    width: 24px;
+    height: 24px;
+    appearance: none;
+    border: 1px solid $grey_color;
+    border-radius: 50%;
+    cursor: pointer;
   }
 }
