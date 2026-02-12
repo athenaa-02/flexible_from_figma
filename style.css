@@ -159,4 +159,18 @@ main .remember_box {
   border: 1px solid #cccccc;
   border-radius: 50%;
   cursor: pointer;
+}
+
+select {
+  width: 100%;
+  height: 56px;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 32px;
+  border: 1px solid #cccccc;
+  color: #666666;
+  outline: none;
+}
+select:focus {
+  border-color: #7a5cfa;
 }/*# sourceMappingURL=style.css.map */
